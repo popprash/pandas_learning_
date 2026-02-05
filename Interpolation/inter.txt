@@ -1,0 +1,18 @@
+Interpolation is a technique that helps find the missing Value from a sequence(follows a method)
+eg->
+10
+20
+30
+NaN
+40
+50
+
+. Preseves data Integrity
+. Smooth Trends
+. Avoid Data Loss
+interpolate()
+
+LINEAR
+POLYNOMIAL
+TIME
+(most used)

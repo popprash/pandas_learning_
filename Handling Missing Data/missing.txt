@@ -1,0 +1,13 @@
+NaN (Not a Number)
+None (for object data type)
+
+isnull()
+
+True --> NaN is missing
+False --> Value is Present
+
+Interpolation is used for 
+    > Time series Data
+    >Numeric data with Trends
+    > Avoid dropping rows
+    
